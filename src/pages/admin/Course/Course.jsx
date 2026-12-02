@@ -1,5 +1,5 @@
 import { useState, useEffect, useLayoutEffect, useRef } from 'react';
-import './Master_Course.css';
+import './Course.css';
 import * as XLSX from 'xlsx';
 import axios from 'axios';
 import downloadIcon from '../../../assets/icons/down.png';
@@ -547,8 +547,8 @@ export default function Course() {
             <input type="file" ref={fileInputRef} style={{ display: 'none' }} onChange={handleFileChange} accept=".xlsx, .xls" />
             <div className="Header">
                 <div>
-                    <h1 className="page_title">과목 관리</h1>
-                    <p className="page_subtitle">학기별 개설 과목의 상세 정보를 설정하고 관리하는 페이지입니다.</p>
+                    <h1 className="page_title">강의 관리</h1>
+                    <p className="page_subtitle">학기별 개설 강의의 상세 정보를 설정하고 관리하는 페이지입니다.</p>
                 </div>
 
                 <div className="button_group">

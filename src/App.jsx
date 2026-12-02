@@ -5,7 +5,7 @@ import Register from './pages/admin/Register/Register';
 import Dashboard from './pages/admin/Dashboard/Dashboard';
 import Layout from './component/Layout/Layout';
 import DashboardDetail from './pages/admin/DashboardDetail/DashboardDetail';
-import MasterCourse from './pages/admin/Master_Course/Master_Course';
+import Course from './pages/admin/Course/Course';
 import Lectureroom from './pages/admin/Lectureroom/Lectureroom';
 import Curriculum from './pages/admin/Curriculum/Curriculum';
 import Assignment from './pages/admin/Assignment/Assignment';
@@ -37,7 +37,7 @@ function App() {
           <Route element={<Layout userRole={userRole} />}>
             <Route path="/dashboard" element={<Dashboard/>}/>
             <Route path="/dashboard/:professorId" element={<DashboardDetail/>}/>
-            <Route path="/mastercourse" element={<MasterCourse/>}/>
+            <Route path="/course" element={<Course/>}/>
             <Route path="/lectureroom" element={<Lectureroom/>}/>
             <Route path="/curriculum" element={<Curriculum/>}/>
             <Route path="/assignments" element={<Assignment/>}/>

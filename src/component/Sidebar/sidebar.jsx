@@ -20,7 +20,7 @@ const menuItems = {
     { name: '강의실 관리', path: '/lectureroom', icon: classroomIcon },
     { name: '학기 관리', path: '/semesters', icon: semesterIcon },
     { name: '전공 관리', path: '/majors', icon: majorIcon },
-    { name: '과목 관리', path: '/mastercourse', icon: courseIcon },
+    { name: '강의 관리', path: '/course', icon: courseIcon },
     { name: '커리큘럼 관리', path: '/curriculum', icon: curriculumIcon },
     { name: '교수 현황', path: '/professor', icon: professorIcon },
     { name: '과목 배정 관리', path: '/assignments', icon: assignmentIcon },
